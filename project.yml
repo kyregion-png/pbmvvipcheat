@@ -1,0 +1,21 @@
+
+name: PBMVVIPCheat
+
+options:
+  bundleIdPrefix: com.renat
+
+targets:
+  PBMVVIPCheat:
+    type: application
+    platform: iOS
+    deploymentTarget: "16.0"
+    sources:
+      - Sources/PBMVVIPCheat
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.renat.pbmvvipcheat
+        PRODUCT_NAME: pbmvvipcheat
+        INFOPLIST_KEY_CFBundleDisplayName: pbmvvipcheat
+        TARGETED_DEVICE_FAMILY: "1,2"
+        SWIFT_VERSION: "5.0"
+        GENERATE_INFOPLIST_FILE: YES
